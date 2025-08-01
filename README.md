@@ -37,5 +37,5 @@ Una aplicación móvil de recordatorios desarrollada en **Android Studio con Jav
 ### 1. Clona este repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/recordatorios-android.git
+git https://github.com/Drsprog/Aplicacion-de-recordatorios-movil-Android
 cd recordatorios-android
